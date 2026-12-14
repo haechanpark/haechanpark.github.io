@@ -1,259 +1,148 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
-
-  <title>H.C. - Portfolio</title>
-  <link rel="shortcut icon" type="image/x-icon" href="images/NEW.png"/>
-  <link href="index.css" type ="text/css" rel="stylesheet"/>
-  <link href="style.css" type ="text/css" rel="stylesheet"/>
-  <script src="index.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=PT+Serif&display=swap" rel="stylesheet">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Ubuntu&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Arimo&family=Ubuntu&display=swap" rel="stylesheet">
-  <link rel="stylesheet/less" type="text/css" href="styles.less" />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
-  <script src="less.js" type="text/javascript"></script>
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HCP Portfolio</title>
+  <meta name="description" content="Portfolio of Hae Chan Park, electrical engineer (UCSB): PCB design, computer architecture, FPGAs and digital logic.">
+  <link rel="icon" type="image/png" href="images/NEW.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="index.css" rel="stylesheet">
+  <script src="main.js" defer></script>
 </head>
 <body>
-  <script>
-    AOS.init();
-  </script>
-  <div class="hamburger-menu sidenav">
+  <div class="page">
+    <header class="header fade">
+      <a class="brand" href="index.html">Hae Chan Park</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a class="nav__resume" href="resources/ParkHaeChan_ResumeBC.pdf" target="_blank" rel="noopener">Résumé</a>
+        <a href="mailto:kevinparkdhs@gmail.com">Contact</a>
+      </nav>
+    </header>
 
-      <input id="menu__toggle" type="checkbox" />
-      <label class="menu__btn" for="menu__toggle">
-        <span></span>
-      </label>
+    <main class="catalog">
+      <div class="catalog__head fade" style="--d:.05s">
+        <div>
+          <span class="label">Catalog</span>
+          <h1>All <span class="hl hl--lavender">projects</span></h1>
+        </div>
+      </div>
+      <div class="grid fade" style="--d:.12s">
+        <div class="card" data-cat="hardware digital">
+          <div class="card__img"><img src="images/8bit.png" alt="8-Bit CPU" loading="lazy" width="736" height="704"></div>
+          <div class="card__body">
+            <span class="card__meta">June 2025 – August 2025 · Dublin, CA</span>
+            <h3>8-Bit CPU</h3>
+            <p>Revisiting the 4-bit processor project but this time improving power distribution, clockspeed, and adding more instructions.</p>
+          </div>
+        </div>
+        <a class="card" data-cat="hardware" href="resources/137b_lab3.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/amp.png" alt="Class D Audio Amplifier" loading="lazy" width="896" height="798"></div>
+          <div class="card__body">
+            <span class="card__meta">May 2025 – June 2025 · Santa Barbara, CA</span>
+            <h3>Class D Audio Amplifier</h3>
+            <p>Built a Class D audio amplifier using integrators, comparators, an LC filter, and a driver stage to work with 8 Ohm load. Driver stage designed with MOSFETs.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <a class="card" data-cat="robotics" href="https://capstone.engineering.ucsb.edu/projects/autotenth" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/capstone.png" alt="Autotenth Autonomous Car" loading="lazy" width="896" height="798"></div>
+          <div class="card__body">
+            <span class="card__meta">September 2024 – June 2025 · Santa Barbara, CA</span>
+            <h3>Autotenth Autonomous Car</h3>
+            <p>Worked with a team of four engineers to build an autonomous 1/10th scale car using ROS and various sensors to navigate tracks and won 2nd in the tournament.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <a class="card" data-cat="digital" href="resources/CPM-PROJECT.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/cpm.png" alt="Command Processor Module (CPM)" loading="lazy" width="730" height="667"></div>
+          <div class="card__body">
+            <span class="card__meta">May 2025 – June 2025 · Santa Barbara, CA</span>
+            <h3>Command Processor Module (CPM)</h3>
+            <p>Built a simple CPM that processes commands received via JTAG AXI interface and executes operations using BRAM.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <a class="card" data-cat="digital" href="resources/tunerreport.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/tuner.png" alt="Chromatic Tuner" loading="lazy" width="896" height="798"></div>
+          <div class="card__body">
+            <span class="card__meta">September 2024 – December 2024 · Santa Barbara, CA</span>
+            <h3>Chromatic Tuner</h3>
+            <p>Built a chromatic tuner using the Nexys A7 FPGA board to detect the frequency of an audio signal.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <div class="card" data-cat="digital">
+          <div class="card__img"><img src="images/artya7.jpg" alt="FPGA Board Tests" loading="lazy" width="500" height="495"></div>
+          <div class="card__body">
+            <span class="card__meta">June 2023 – August 2023 · Santa Barbara, CA</span>
+            <h3>FPGA Board Tests</h3>
+            <p>Using the Digilent ARTYA7 Artix-7 100T FPGA board along with Vivado Suite and Verilog to develop basic tests to test chips. Worked with the Kim Group @ UCSB.</p>
+          </div>
+        </div>
+        <div class="card" data-cat="hardware digital">
+          <div class="card__img"><img src="images/pcb.png" alt="ATmega328 Computer" loading="lazy" width="500" height="504"></div>
+          <div class="card__body">
+            <span class="card__meta">June 2023 – August 2023 · Santa Barbara, CA</span>
+            <h3>ATmega328 Computer</h3>
+            <p>Rudimentary 8-bit functional computer that runs a version of Basic through the usage of two ATmega328PU chips.</p>
+          </div>
+        </div>
+        <a class="card" data-cat="hardware digital" href="https://docs.google.com/document/d/1kxcEUhw5xpbiw1BNX7KYCcNYDxo8A36BgpGBvyZL4uw/edit?usp=sharing" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/breadboard.PNG" alt="IIC-1 Breadboard Processor" loading="lazy" width="867" height="746"></div>
+          <div class="card__body">
+            <span class="card__meta">February 2023 – April 2023 · Santa Barbara, CA</span>
+            <h3>IIC-1 Breadboard Processor</h3>
+            <p>A fully functional 4-bit breadboard processor built from over 25+ 7400 series TTL chips and other relevant components.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <a class="card" data-cat="robotics" href="resources/wasteonwheels.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/wasterobot.PNG" alt="Waste on Wheels Robot" loading="lazy" width="703" height="730"></div>
+          <div class="card__body">
+            <span class="card__meta">January 2022 – April 2022 · Santa Barbara, CA</span>
+            <h3>Waste on Wheels Robot</h3>
+            <p>Led a team of three to design an Arduino-based robot designed to prevent littering and environmental damage equipped with various sensors and a Pixy2 camera.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <div class="card" data-cat="other">
+          <div class="card__img"><div class="card__logo" aria-hidden="true">HCP</div></div>
+          <div class="card__body">
+            <span class="card__meta">June 2021 – Present · Dublin, CA</span>
+            <h3>Personal Website</h3>
+            <p>You are looking at it! A personal website to showcase my skills, projects, and experiences. Built using HTML+CSS.</p>
+          </div>
+        </div>
+        <a class="card" data-cat="other" href="https://docs.google.com/document/d/10i7A8lt__mUI46JHn0iEEcLXLdFqxjUn0_DjD4eoxQA/edit?usp=sharing" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/covid.PNG" alt="CovFo/DIPS" loading="lazy" width="658" height="530"></div>
+          <div class="card__body">
+            <span class="card__meta">April 2020 – May 2020 · Dublin, CA</span>
+            <h3>CovFo/DIPS</h3>
+            <p>The product is made to make the lives of people safer using a virus tracker application and system during the COVID-19 Pandemic.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+        <a class="card" data-cat="other" href="https://docs.google.com/document/d/1VL_XI-SSfod1CpYtnrzujnC9ILy89XTf3n54AkM8RLY/edit?usp=sharing" target="_blank" rel="noopener">
+          <div class="card__img"><img src="images/piston.PNG" alt="Squarefold" loading="lazy" width="431" height="434"></div>
+          <div class="card__body">
+            <span class="card__meta">May 2019 – June 2019 · Dublin, CA</span>
+            <h3>Squarefold</h3>
+            <p>Squarefold is an innovative solution to resolve the growing issue of space in urban areas.</p>
+            <span class="card__cta">View the documentation <span>↗</span></span>
+          </div>
+        </a>
+      </div>
+    </main>
 
-
-
-    <ul class="menu__box">
-      <li><a class="" href="index.html">Home</a></li>
-      <li><a class="" href="index.html#about">About</a></li>
-			<li><a class="" href="#">Projects</a></li>
-			<li><a class="" href="index.html#contact">Contact</a></li>
-    </ul>
+    <footer class="footer">
+      <span>Made with ❤️ by Hae Chan</span>
+      <span>© <span data-year>2026</span></span>
+    </footer>
   </div>
-
-
- 
-  <section class="container home-main3" id="projects">
-    <div class=' margin-spacing1'>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><img id ="myBtn" class="zoom fold1 imageshadow"src="images/8bit.png"></p>
-        <h4 style ='text-align: center;'>
-            8-Bit CPU
-        </h4>
-        <p>
-            🕗 June 2025 - August 2025
-        </p>
-        <p>
-          📍 Dublin, CA
-        </p>
-        <p >
-          Revisiting the 4-bit processor project but this time improving power distribution, clockspeed, and adding more instructions.
-        </p>
-        <p>
-          
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><a target = '_blank' href ='resources/137b_lab3.pdf'><img id ="myBtn" class="zoom fold1 imageshadow"src="images/amp.png"></a></p>
-        <h4 style ='text-align: center;'>
-            Class D Audio Amplifier
-        </h4>
-        <p>
-            🕗 May 2025 - June 2025
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p style ="margin-bottom: 50px;">
-            Built a Class D audio amplifier using integrators, comparators, an LC filter, and a driver stage to work with 8 Ohm load. Driver stage designed with MOSFETs.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><a target = '_blank' href ='https://capstone.engineering.ucsb.edu/projects/autotenth'><img id ="myBtn" class="zoom fold1 imageshadow"src="images/capstone.png"></a></p>
-        <h4 style ='text-align: center;'>
-            Autotenth Autonomous Car
-        </h4>
-        <p>
-            🕗 September 2024 - June 2025
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p style ="margin-bottom: 50px;">
-          Worked with a team of four engineers to build an autonomous 1/10th scale car using ROS and various sensors to navigate tracks and won 2nd in the tournament.
-        </p >
-      </div>
-
-      <div class="col-lg-3">
-        <p style="text-align: center; "><a target = '_blank' href ='resources/CPM-PROJECT.pdf'><img id ="myBtn" class="zoom fold1 imageshadow"src="images/cpm.png"></a></p>
-        <h4 style ='text-align: center;'>
-            Command Processor Module (CPM)
-        </h4>
-        <p>
-            🕗 May 2025 - June 2025
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          Built a simple CPM that processes commands received via JTAG AXI interface and executes operations using BRAM.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><a target = '_blank' href ='resources/tunerreport.pdf'><img id ="myBtn" class="zoom fold1 imageshadow"src="images/tuner.png"></a></p>
-        <h4 style ='text-align: center;'>
-            Chromatic Tuner
-        </h4>
-        <p>
-            🕗 September 2024 - December 2024
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          Built a chromatic tuner using the Nexys A7 FPGA board to detect the frequency of an audio signal.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><img id ="myBtn" class="zoom fold1 imageshadow"src="images/artya7.jpg"></p>
-        <h4 style ='text-align: center;'>
-            FPGA Board Tests
-        </h4>
-        <p>
-            🕗 June 2023 - August 2023
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          Using the Digilent ARTYA7 Artix-7 100T FPGA board along with Vivado Suite and Verilog to develop basic tests to test chips. Worked with the Kim Group @ UCSB.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center;"><img id ="myBtn1"  class="zoom fold1 imageshadow"src="images/pcb.png"></p>
-        <h4 style ='text-align: center;'>
-            ATmega328 Computer
-        </h4>
-        <p>
-            🕗 June 2023 - August 2023
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          Rudimentary 8-bit functional computer that runs a version of Basic through the usage of two ATmega328PU chips.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><a target="_blank" href="https://docs.google.com/document/d/1kxcEUhw5xpbiw1BNX7KYCcNYDxo8A36BgpGBvyZL4uw/edit?usp=sharing"><img id ="myBtn2"  class="zoom fold1 imageshadow"src="images/breadboard.PNG"></a></p>
-        <h4 style ='text-align: center;'>
-            IIC-1 Breadboard Processor
-        </h4>
-        <p>
-            🕗 February 2023 - April 2023
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          A fully functional 4-bit breadboard processor built from over 25+ 7400 series TTL chips and other relevant components. 
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center;"><a target = '_blank' href ='resources/wasteonwheels.pdf'><img  id ="myBtn3"  class="zoom fold1 imageshadow"src="images/wasterobot.PNG"></a></p>
-        <h4 style ='text-align: center;'>
-            Waste on Wheels Robot
-        </h4>
-        <p>
-            🕗 January 2022 - April 2022
-        </p>
-        <p>
-          📍 Santa Barbara, CA
-        </p>
-        <p >
-          Led a team of three to design an Arduino-based robot designed to prevent littering and environmental damage equipped with various sensors and a Pixy2 camera.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center; "><img id ="myBtn" class="zoom fold1 imageshadow"src="images/NEW.png"></p>
-        <h4 style ='text-align: center;'>
-            Personal Website
-        </h4>
-        <p>
-            🕗 June 2021 - Present
-        </p>
-        <p>
-          📍 Dublin, CA
-        </p>
-        <p >
-          You are looking at it! A personal website to showcase my skills, projects, and experiences. Built using HTML+CSS.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center;"><a target="_blank" href="https://docs.google.com/document/d/10i7A8lt__mUI46JHn0iEEcLXLdFqxjUn0_DjD4eoxQA/edit?usp=sharing"><img  id ="myBtn4"  class="zoom fold1 imageshadow" src="images/covid.PNG" ></a></p>
-        <h4 style ='text-align: center;'>
-            CovFo/DIPS
-        </h4>
-        <p>
-            🕗 April 2020 - May 2020
-        </p>
-        <p>
-          📍 Dublin, CA
-        </p>
-        <p >
-          The product is made to make the lives of people safer using a virus tracker application and system during the COVID-19 Pandemic.
-        </p>
-      </div>
-      <div class="col-lg-3">
-        <p style="text-align: center;"><a target="_blank" href="https://docs.google.com/document/d/1VL_XI-SSfod1CpYtnrzujnC9ILy89XTf3n54AkM8RLY/edit?usp=sharing"><img id ="myBtn5" class="zoom fold1 imageshadow"src="images/piston.PNG"></a></p>
-        <h4 style ='text-align: center;'>
-            Squarefold
-        </h4>
-        <p>
-            🕗 May 2019 - June 2019
-        </p>
-        <p>
-          📍 Dublin, CA
-        </p>
-        <p >
-          Squarefold is an innovative solution to resolve the growing issue of space in urban areas.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <footer class= "footer-font"style="padding-bottom: 5vh;">
-
-    <div style="margin-top: 6vh;" >
-      <a target="_blank" href="https://github.com/haechanpark"><img class = "zoom" src="images/git.png" style="width:40px;height:40px;vertical-align:middle;"></a>
-      <a target="_blank" href="https://www.linkedin.com/in/hae-chan-park-b84b43154/"><img class = "zoom" src="images/linkedinblack.webp" style="width:70px;height:70px;vertical-align:middle;"></a>
-      <span style="vertical-align: middle;margin-bottom: 10vh;"> Made with <span >❤️</span> by Hae Chan</span>
-      
-    </div>
-
-
-  </footer>
-
-
-
-
-
-  
-
 </body>
-
 </html>
-
-
-
