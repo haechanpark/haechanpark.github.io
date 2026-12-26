@@ -129,6 +129,25 @@ a { color: inherit; text-decoration: none; }
 }
 .intro p b { color: var(--text); font-weight: 500; }
 
+.job {
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  background: var(--soft);
+  border-radius: 12px;
+  max-width: 34rem;
+}
+.job__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .15rem 1rem;
+  align-items: baseline;
+}
+.job__top b { font-weight: 600; font-size: .95rem; }
+.job__top span { font-size: .8rem; color: var(--faint); }
+.job__org { font-size: .85rem; color: var(--muted); }
+.intro .job p { margin: .35rem 0 0; font-size: .88rem; line-height: 1.55; }
+
 .links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.75rem; }
 .pill {
   display: inline-flex;
